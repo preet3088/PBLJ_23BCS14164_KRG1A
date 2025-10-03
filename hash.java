@@ -129,7 +129,7 @@ public class hash {
 
                 case "7":
                     running = false;
-                    System.out.println("Exiting... Goodbye!");
+                    System.out.println("Exit");
                     break;
 
                 default:
